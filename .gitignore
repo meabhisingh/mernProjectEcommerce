@@ -1,0 +1,5 @@
+!.env.example
+!.env.sample
+!.env.template
+config.bat
+node_modules
